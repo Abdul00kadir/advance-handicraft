@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="68%" stop-color="#EFECE2"/>
+      <stop offset="100%" stop-color="#E5E0D3"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#DED8C9" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="shadowSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2A261F" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2A261F" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2A261F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="zincSpangle" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="transparent"/>
+      <polygon points="0,0 24,8 14,28" fill="#FFFFFF" fill-opacity="0.09"/>
+      <polygon points="24,8 52,0 44,24" fill="#4C565C" fill-opacity="0.08"/>
+      <polygon points="14,28 44,24 30,52" fill="#FFFFFF" fill-opacity="0.07"/>
+      <polygon points="44,24 60,40 30,52" fill="#3D464C" fill-opacity="0.09"/>
+      <polygon points="0,34 14,28 30,52 6,60" fill="#6D777E" fill-opacity="0.06"/>
+      <polygon points="30,52 60,40 60,60" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="brushedGrain" width="120" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.5" x2="120" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="0.8"/>
+      <line x1="0" y1="4.5" x2="120" y2="4.5" stroke="#1E2427" stroke-opacity="0.05" stroke-width="0.8"/>
+      <line x1="0" y1="7" x2="120" y2="7" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="speckleTexture" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="0.8" fill="#000000" fill-opacity="0.06"/>
+      <circle cx="15" cy="12" r="0.7" fill="#FFFFFF" fill-opacity="0.06"/>
+      <circle cx="22" cy="24" r="0.9" fill="#000000" fill-opacity="0.05"/>
+      <circle cx="9" cy="21" r="0.6" fill="#FFFFFF" fill-opacity="0.05"/>
+      <circle cx="24" cy="5" r="0.7" fill="#000000" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="giRailBody" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0%" stop-color="#8A9398"/>
+       <stop offset="28%" stop-color="#C5CCCF"/>
+       <stop offset="56%" stop-color="#A1AAAE"/>
+       <stop offset="85%" stop-color="#CFD5D8"/>
+       <stop offset="100%" stop-color="#7D868B"/>
+     </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#studioBg)"/>
+  <rect x="0" y="540" width="1200" height="360" fill="url(#floorGrad)"/>
+  <ellipse cx="600" cy="672" rx="320" ry="44" fill="url(#shadowSoft)"/>
+     <!-- Dual Curved Metal Hooks rising behind planter -->
+     <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+       <path d="M 424 415 L 424 236 C 424 192 496 192 496 236 L 496 314" stroke="#5F686D" stroke-width="18"/>
+       <path d="M 424 415 L 424 236 C 424 192 496 192 496 236 L 496 314" stroke="#CED4D7" stroke-width="6"/>
+       <path d="M 776 415 L 776 236 C 776 192 704 192 704 236 L 704 314" stroke="#5F686D" stroke-width="18"/>
+       <path d="M 776 415 L 776 236 C 776 192 704 192 704 236 L 704 314" stroke="#CED4D7" stroke-width="6"/>
+     </g>
+     <!-- Hook mounting brackets -->
+     <rect x="404" y="378" width="40" height="44" rx="3" fill="#8C959A" stroke="#5D666B" stroke-width="1.5"/>
+     <circle cx="424" cy="398" r="4" fill="#4E565B"/>
+     <rect x="756" y="378" width="40" height="44" rx="3" fill="#8C959A" stroke="#5D666B" stroke-width="1.5"/>
+     <circle cx="776" cy="398" r="4" fill="#4E565B"/>
+     <!-- Rectangular-Oval Railing Planter Trough -->
+     <path d="M 272 396 L 314 636 C 314 668 886 668 886 636 L 928 396 Z" fill="url(#giRailBody)"/>
+     <path d="M 272 396 L 314 636 C 314 668 886 668 886 636 L 928 396 Z" fill="url(#brushedGrain)"/>
+     <path d="M 272 396 L 314 636 C 314 668 886 668 886 636 L 928 396 Z" fill="url(#zincSpangle)" fill-opacity="0.35"/>
+     <!-- Decorative Center Groove -->
+     <path d="M 294 510 Q 600 546 906 510" fill="none" stroke="#5E676C" stroke-opacity="0.34" stroke-width="3"/>
+     <path d="M 294 513 Q 600 549 906 513" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.8"/>
+     <!-- Top Rim & Interior -->
+     <ellipse cx="600" cy="396" rx="328" ry="44" fill="#A2ABAF" stroke="#646D72" stroke-width="2"/>
+     <ellipse cx="600" cy="399" rx="312" ry="36" fill="#636C71"/>
+     <ellipse cx="600" cy="396" rx="328" ry="44" fill="none" stroke="#EEF2F3" stroke-opacity="0.7" stroke-width="2.6"/>
+     <path d="M 268 396 C 268 432 932 432 932 396" fill="none" stroke="#5F686D" stroke-opacity="0.4" stroke-width="4"/>
+</svg>

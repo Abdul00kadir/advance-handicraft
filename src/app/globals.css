@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Warm Ivory & Sand Neutrals */
+  --color-cream: #faf7f2;
+  --color-surface: #ffffff;
+  --color-muted-surface: #f3ede2;
+  --color-border-soft: #e6decb;
+  --color-border-strong: #d1c4aa;
+
+  /* Rich Deep Emerald Primary (replaces muted sage) */
+  --color-sage: #0f5c4d;
+  --color-sage-dark: #0a4338;
+  --color-sage-deep: #0d332c;
+  --color-sage-tint: #e3f1ed;
+
+  /* Burnished Brass / Moradabad Gold Accent */
+  --color-brass: #b8863b;
+  --color-brass-dark: #976a29;
+  --color-brass-light: #e5c68c;
+  --color-brass-tint: #f8f0e1;
+
+  /* Original WhatsApp Brand Colors */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1da851;
+
+  /* Text & Metallics */
+  --color-charcoal: #16201d;
+  --color-text-muted: #4d5a56;
+  --color-metallic: #7e8b87;
+  --color-metallic-light: #c8d3cf;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf7f2;
+  color: #16201d;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #16201d;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #0f5c4d;
+  color: #faf7f2;
+}
+
+/* Subtle warm brass + emerald architectural grid */
+.bg-architectural-grid {
+  background-image: linear-gradient(to right, rgba(15, 92, 77, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 134, 59, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

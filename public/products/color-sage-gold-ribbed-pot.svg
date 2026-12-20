@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="68%" stop-color="#EFECE2"/>
+      <stop offset="100%" stop-color="#E5E0D3"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#DED8C9" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="shadowSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2A261F" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2A261F" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2A261F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="zincSpangle" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="transparent"/>
+      <polygon points="0,0 24,8 14,28" fill="#FFFFFF" fill-opacity="0.09"/>
+      <polygon points="24,8 52,0 44,24" fill="#4C565C" fill-opacity="0.08"/>
+      <polygon points="14,28 44,24 30,52" fill="#FFFFFF" fill-opacity="0.07"/>
+      <polygon points="44,24 60,40 30,52" fill="#3D464C" fill-opacity="0.09"/>
+      <polygon points="0,34 14,28 30,52 6,60" fill="#6D777E" fill-opacity="0.06"/>
+      <polygon points="30,52 60,40 60,60" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="brushedGrain" width="120" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.5" x2="120" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="0.8"/>
+      <line x1="0" y1="4.5" x2="120" y2="4.5" stroke="#1E2427" stroke-opacity="0.05" stroke-width="0.8"/>
+      <line x1="0" y1="7" x2="120" y2="7" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="speckleTexture" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="0.8" fill="#000000" fill-opacity="0.06"/>
+      <circle cx="15" cy="12" r="0.7" fill="#FFFFFF" fill-opacity="0.06"/>
+      <circle cx="22" cy="24" r="0.9" fill="#000000" fill-opacity="0.05"/>
+      <circle cx="9" cy="21" r="0.6" fill="#FFFFFF" fill-opacity="0.05"/>
+      <circle cx="24" cy="5" r="0.7" fill="#000000" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="sagePotBody" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0%" stop-color="#76887B"/>
+       <stop offset="28%" stop-color="#B0C2B5"/>
+       <stop offset="56%" stop-color="#90A395"/>
+       <stop offset="84%" stop-color="#B9C9BD"/>
+       <stop offset="100%" stop-color="#6B7C70"/>
+     </linearGradient>
+     <linearGradient id="goldRim" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0%" stop-color="#9B7230"/>
+       <stop offset="25%" stop-color="#E8C97E"/>
+       <stop offset="50%" stop-color="#C89D4A"/>
+       <stop offset="78%" stop-color="#F0D48C"/>
+       <stop offset="100%" stop-color="#8B6323"/>
+     </linearGradient>
+     <linearGradient id="sageIn" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0%" stop-color="#56665B"/>
+       <stop offset="50%" stop-color="#7B8E81"/>
+       <stop offset="100%" stop-color="#4A584E"/>
+     </linearGradient>
+     <clipPath id="potClip">
+       <path d="M 380 288 L 414 636 C 414 696 786 696 786 636 L 820 288 Z"/>
+     </clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#studioBg)"/>
+  <rect x="0" y="540" width="1200" height="360" fill="url(#floorGrad)"/>
+  <ellipse cx="600" cy="698" rx="228" ry="42" fill="url(#shadowSoft)"/>
+     <!-- Ribbed Body -->
+     <path d="M 380 288 L 414 636 C 414 696 786 696 786 636 L 820 288 Z" fill="url(#sagePotBody)"/>
+     <!-- Crisp Vertical Fluting/Ribs clipped to body -->
+     <g clip-path="url(#potClip)">
+       <rect x="386" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="395" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="404.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="413.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="423" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="432" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="441.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="450.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="460" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="469" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="478.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="487.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="497" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="506" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="515.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="524.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="534" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="543" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="552.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="561.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="571" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="580" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="589.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="598.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="608" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="617" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="626.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="635.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="645" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="654" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="663.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="672.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="682" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="691" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="700.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="709.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="719" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="728" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="737.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="746.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="756" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="765" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="774.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="783.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="793" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="802" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+       <rect x="811.5" y="270" width="9" height="440" fill="#FFFFFF" fill-opacity="0.14"/>
+                   <rect x="820.5" y="270" width="9" height="440" fill="#2A3A2F" fill-opacity="0.10"/>
+     </g>
+     <!-- Bottom Gold Foot Ring -->
+     <path d="M 412 630 C 412 688 788 688 788 630 L 788 648 C 788 706 412 706 412 648 Z" fill="url(#goldRim)"/>
+     <!-- Gleaming Brass/Gold Rim Collar -->
+     <path d="M 378 286 L 382 320 C 382 368 818 368 818 320 L 822 286 Z" fill="url(#goldRim)"/>
+     <ellipse cx="600" cy="286" rx="222" ry="46" fill="url(#goldRim)" stroke="#8F6728" stroke-width="1.5"/>
+     <ellipse cx="600" cy="289" rx="200" ry="38" fill="url(#sageIn)"/>
+     <ellipse cx="600" cy="286" rx="222" ry="46" fill="none" stroke="#F8E4AD" stroke-opacity="0.85" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="68%" stop-color="#EFECE2"/>
+      <stop offset="100%" stop-color="#E5E0D3"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#DED8C9" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="shadowSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2A261F" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2A261F" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2A261F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="zincSpangle" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="transparent"/>
+      <polygon points="0,0 24,8 14,28" fill="#FFFFFF" fill-opacity="0.09"/>
+      <polygon points="24,8 52,0 44,24" fill="#4C565C" fill-opacity="0.08"/>
+      <polygon points="14,28 44,24 30,52" fill="#FFFFFF" fill-opacity="0.07"/>
+      <polygon points="44,24 60,40 30,52" fill="#3D464C" fill-opacity="0.09"/>
+      <polygon points="0,34 14,28 30,52 6,60" fill="#6D777E" fill-opacity="0.06"/>
+      <polygon points="30,52 60,40 60,60" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="brushedGrain" width="120" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.5" x2="120" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="0.8"/>
+      <line x1="0" y1="4.5" x2="120" y2="4.5" stroke="#1E2427" stroke-opacity="0.05" stroke-width="0.8"/>
+      <line x1="0" y1="7" x2="120" y2="7" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="speckleTexture" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="0.8" fill="#000000" fill-opacity="0.06"/>
+      <circle cx="15" cy="12" r="0.7" fill="#FFFFFF" fill-opacity="0.06"/>
+      <circle cx="22" cy="24" r="0.9" fill="#000000" fill-opacity="0.05"/>
+      <circle cx="9" cy="21" r="0.6" fill="#FFFFFF" fill-opacity="0.05"/>
+      <circle cx="24" cy="5" r="0.7" fill="#000000" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="vintageSteel" x1="0" y1="0" x2="1" y2="0">
+       <stop offset="0%" stop-color="#5C6061"/>
+       <stop offset="28%" stop-color="#9A9E9D"/>
+       <stop offset="56%" stop-color="#767A79"/>
+       <stop offset="86%" stop-color="#A8ACAA"/>
+       <stop offset="100%" stop-color="#515556"/>
+     </linearGradient>
+     <linearGradient id="backPlate" x1="0" y1="0" x2="0" y2="1">
+       <stop offset="0%" stop-color="#8C908F"/>
+       <stop offset="100%" stop-color="#696D6D"/>
+     </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#studioBg)"/>
+  <rect x="0" y="540" width="1200" height="360" fill="url(#floorGrad)"/>
+  <!-- Soft wall cast shadow -->
+     <path d="M 382 224 L 856 224 L 856 440 C 856 640 726 700 620 700 C 514 700 382 640 382 440 Z" fill="#2A261F" fill-opacity="0.16" transform="translate(26,28)"/>
+     <!-- Flat Backplate -->
+     <rect x="356" y="196" width="488" height="260" rx="8" fill="url(#backPlate)" stroke="#4C5050" stroke-width="2"/>
+     <rect x="356" y="196" width="488" height="260" rx="8" fill="url(#zincSpangle)" fill-opacity="0.3"/>
+     <!-- Mounting Holes -->
+     <circle cx="404" cy="242" r="11" fill="#F2EFE6" stroke="#4D5151" stroke-width="2.5"/>
+     <circle cx="796" cy="242" r="11" fill="#F2EFE6" stroke="#4D5151" stroke-width="2.5"/>
+     <!-- Half-Round Pocket Body -->
+     <path d="M 356 410 L 392 612 C 420 690 780 690 808 612 L 844 410 Z" fill="url(#vintageSteel)"/>
+     <path d="M 356 410 L 392 612 C 420 690 780 690 808 612 L 844 410 Z" fill="url(#zincSpangle)" fill-opacity="0.4"/>
+     <!-- Subtle Patina Ribs -->
+     <path d="M 374 504 Q 600 572 826 504" fill="none" stroke="#45494A" stroke-opacity="0.42" stroke-width="3.5"/>
+     <path d="M 374 508 Q 600 576 826 508" fill="none" stroke="#DCDFD9" stroke-opacity="0.28" stroke-width="1.8"/>
+     <!-- Rolled Top Half-Oval Lip -->
+     <path d="M 352 410 C 352 486 848 486 848 410" fill="#525657" fill-opacity="0.22" stroke="#434748" stroke-width="3"/>
+     <path d="M 352 410 C 352 486 848 486 848 410" fill="none" stroke="#C8CCC8" stroke-opacity="0.7" stroke-width="4"/>
+     <line x1="356" y1="410" x2="844" y2="410" stroke="#484C4C" stroke-width="3"/>
+     <!-- Rivets at Rim Corners -->
+     <circle cx="378" cy="422" r="5" fill="#464A4A"/>
+     <circle cx="822" cy="422" r="5" fill="#464A4A"/>
+</svg>
