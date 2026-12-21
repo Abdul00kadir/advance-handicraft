@@ -89,8 +89,16 @@ export default function Navbar() {
     } else {
       document.body.style.overflow = "";
     }
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        setDropdownOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
     return () => {
       document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKeyDown);
     };
   }, [mobileOpen]);
 
@@ -98,25 +106,28 @@ export default function Navbar() {
     pathname.startsWith("/products") || pathname.startsWith("/gift-catalog");
 
   return (
-    <header
-      className={`sticky top-0 z-40 w-full transition-colors duration-300 ${
-        scrolled
-          ? "bg-cream/95 backdrop-blur-md border-b border-border-soft shadow-[0_1px_12px_rgba(31,36,33,0.04)]"
-          : "bg-cream/90 backdrop-blur-sm border-b border-border-soft/80"
-      }`}
-    >
+    <>
+      <header
+        className={`sticky top-0 z-50 w-full transition-colors duration-300 ${
+          mobileOpen
+            ? "bg-cream border-b border-border-soft"
+            : scrolled
+              ? "bg-cream/95 backdrop-blur-md border-b border-border-soft shadow-[0_1px_12px_rgba(31,36,33,0.04)]"
+              : "bg-cream/95 backdrop-blur-sm border-b border-border-soft/80"
+        }`}
+      >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
         {/* Brand Logo */}
         <Link
           href="/"
-          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-sm"
+          className="group flex min-w-0 items-center gap-2.5 sm:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-sm"
         >
           <BrandMark />
-          <div className="flex flex-col leading-none">
-            <span className="font-serif text-[23px] font-semibold tracking-tight text-charcoal transition-colors group-hover:text-sage-dark sm:text-[25px]">
+          <div className="flex min-w-0 flex-col leading-none">
+            <span className="truncate font-serif text-[20px] font-semibold tracking-tight text-charcoal transition-colors group-hover:text-sage-dark sm:text-[25px]">
               {SITE.name}
             </span>
-            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.22em] text-text-muted">
+            <span className="mt-0.5 truncate text-[9px] font-medium uppercase tracking-[0.2em] text-text-muted sm:text-[10px] sm:tracking-[0.22em]">
               Moradabad · Est. {SITE.established}
             </span>
           </div>
@@ -262,19 +273,23 @@ export default function Navbar() {
           type="button"
           onClick={() => setMobileOpen((open) => !open)}
           aria-expanded={mobileOpen}
+          aria-controls="mobile-nav-drawer"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-border-soft bg-surface text-charcoal transition-colors hover:border-sage md:hidden cursor-pointer"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-sm border border-border-soft bg-surface text-charcoal transition-colors hover:border-sage md:hidden cursor-pointer"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
+      </header>
 
-      {/* Mobile Drawer */}
+      {/* Mobile Drawer — rendered outside <header> so backdrop-blur never clips fixed positioning */}
       <div
-        className={`fixed inset-x-0 top-20 bottom-0 z-50 border-t border-border-soft bg-cream transition-all duration-300 md:hidden ${
+        id="mobile-nav-drawer"
+        aria-hidden={!mobileOpen}
+        className={`fixed inset-x-0 top-20 bottom-0 z-[60] h-[calc(100dvh-5rem)] border-t border-border-soft bg-cream transition-all duration-300 md:hidden ${
           mobileOpen
-            ? "pointer-events-auto translate-y-0 opacity-100"
-            : "pointer-events-none -translate-y-2 opacity-0"
+            ? "pointer-events-auto visible translate-y-0 opacity-100"
+            : "pointer-events-none invisible -translate-y-2 opacity-0"
         }`}
       >
         <nav
@@ -284,6 +299,7 @@ export default function Navbar() {
           <div className="space-y-1">
             <Link
               href="/"
+              onClick={() => setMobileOpen(false)}
               className={`block border-b border-border-soft py-4 font-serif text-2xl font-medium ${
                 pathname === "/" ? "text-sage-dark" : "text-charcoal"
               }`}
@@ -312,6 +328,7 @@ export default function Navbar() {
                 <div className="mb-4 space-y-2 pl-2">
                   <Link
                     href="/products"
+                    onClick={() => setMobileOpen(false)}
                     className="flex items-center justify-between rounded-sm border border-border-soft bg-surface px-4 py-3.5 text-sm font-medium text-charcoal"
                   >
                     <span className="flex items-center gap-3">
@@ -322,6 +339,7 @@ export default function Navbar() {
                   </Link>
                   <Link
                     href="/gift-catalog"
+                    onClick={() => setMobileOpen(false)}
                     className="flex items-center justify-between rounded-sm border border-border-soft bg-surface px-4 py-3.5 text-sm font-medium text-charcoal"
                   >
                     <span className="flex items-center gap-3">
@@ -336,6 +354,7 @@ export default function Navbar() {
 
             <Link
               href="/about"
+              onClick={() => setMobileOpen(false)}
               className={`block border-b border-border-soft py-4 font-serif text-2xl font-medium ${
                 pathname === "/about" ? "text-sage-dark" : "text-charcoal"
               }`}
@@ -361,6 +380,6 @@ export default function Navbar() {
           </div>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
